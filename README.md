@@ -33,7 +33,7 @@ My primary interests lie in:
 - RTL design, verification and digital logic
 - Hardware acceleration and reliable computing
 
-I enjoy working from the fundamentals of a system — understanding the underlying logic, designing its hardware implementation, and integrating it into a functional system.
+I enjoy working from the fundamentals of a system understanding the underlying logic, designing its hardware implementation, and integrating it into a functional system.
 
 Currently exploring the intersection of **FPGA engineering, embedded systems and hardware reliability.**
 
