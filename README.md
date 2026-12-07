@@ -11,7 +11,7 @@
 <a href="https://github.com/Akshith1376">
 <img src="https://img.shields.io/badge/GitHub-Akshith1376-181717?style=flat-square&logo=github" />
 </a>
-<a href="www.linkedin.com/in/akshithdakshnamurthy">
+<a href="https://www.linkedin.com/in/akshithdakshnamurthy">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
 </a>
 <a href="mailto:akshithdakshnamurthy@gmail.com">
